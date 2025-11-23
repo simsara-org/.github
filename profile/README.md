@@ -8,7 +8,7 @@
 ### SSARA Project
 
 ### 🪙 Current Status
-> **Pre‑launch / Awaiting Token Mint Approval**
+> **Pre‑launch**
 
 The SSARA™ token and associated identities are in preparation.  
 When minting and registry verification are complete, full asset details—policy IDs, registry links, and verification proofs—will be published here.
@@ -29,7 +29,8 @@ When minting and registry verification are complete, full asset details—policy
 ### 📘 Scope & Research
 
 SIMSARA focuses on:
-- Synthetic and collected data for AI and visualization  
+- Synthetic and collected data for AI and visualization
+- Simulation and Automation Tools
 - Real‑time rendering and XR interfaces  
 - Generative and simulated media systems  
 - Privacy‑preserving identity and blockchain interoperability (SSARA)  
